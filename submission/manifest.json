@@ -1,0 +1,74 @@
+{
+  "pipeline_version": "1.0.0",
+  "run_date": "2026-11-27",
+  "sources": [
+    {
+      "name": "PHINC: A Parallel Hinglish Social Media Code-Mixed Corpus for Machine Translation",
+      "url": "https://huggingface.co/datasets/veezbo/phinc/resolve/a50e9b699599284036f934b3f5ccc42baa6724b7/hinglish_english_parallel_corpus.csv?download=true",
+      "license": "CC BY 4.0",
+      "file": "phinc/hinglish_english_parallel_corpus.csv",
+      "documents": 13738,
+      "bytes": 2125039,
+      "sha256": "325ba383cd6d73e0c3128885e2a79133e612ec03d18c8b55506d0b4b12ec68ed",
+      "download_date": "2026-11-27",
+      "revision": "a50e9b699599284036f934b3f5ccc42baa6724b7"
+    },
+    {
+      "name": "Hindi Wikipedia 20231101 (Wikimedia Hugging Face snapshot)",
+      "url": "https://huggingface.co/datasets/wikimedia/wikipedia/resolve/b04c8d1ceb2f5cd4588862100d08de323dccfbaa/20231101.hi/train-00000-of-00002.parquet?download=true",
+      "license": "CC BY-SA 3.0 and GFDL (Wikipedia text; preserve attribution/share-alike obligations)",
+      "file": "wikipedia/train-00000-of-00002.parquet",
+      "documents": 81547,
+      "bytes": 134883945,
+      "sha256": "48001d229cb28d1e74c1f6bac76a1d0ccfc2ffa05c8fb9c2201a5b56108e7c58",
+      "download_date": "2026-11-27",
+      "revision": "b04c8d1ceb2f5cd4588862100d08de323dccfbaa"
+    }
+  ],
+  "input_hashes_sha256": {
+    "phinc/hinglish_english_parallel_corpus.csv": "325ba383cd6d73e0c3128885e2a79133e612ec03d18c8b55506d0b4b12ec68ed",
+    "wikipedia/train-00000-of-00002.parquet": "48001d229cb28d1e74c1f6bac76a1d0ccfc2ffa05c8fb9c2201a5b56108e7c58"
+  },
+  "thresholds": {
+    "near_duplicate_idf_weighted_token_jaccard": 0.9,
+    "near_min_chars": 45,
+    "language_dev_fraction": 0.2,
+    "heldout_per_language": 100
+  },
+  "counts": {
+    "input": 95285,
+    "input_en": 1203,
+    "dropped_language": 3891,
+    "dropped_language_en": 1202,
+    "input_hi-Latn": 10185,
+    "kept_hi-Latn": 10070,
+    "kept_total": 88059,
+    "input_other": 2693,
+    "dropped_language_other": 2689,
+    "dropped_eval_holdout": 200,
+    "dropped_eval_holdout_hi-Latn": 100,
+    "dropped_deduplicate": 3026,
+    "dropped_deduplicate_hi-Latn": 11,
+    "input_hi": 81204,
+    "kept_hi": 77989,
+    "dropped_quality": 26,
+    "dropped_quality_en": 1,
+    "dropped_quality_hi-Latn": 4,
+    "dropped_eval_holdout_hi": 100,
+    "dropped_deduplicate_hi": 3015,
+    "dropped_quality_hi": 17,
+    "dropped_contamination_removed": 83,
+    "dropped_contamination_removed_hi": 83,
+    "dropped_quality_other": 4
+  },
+  "malformed_records_by_source": {},
+  "output": {
+    "format": "jsonl",
+    "kept_documents": 88059,
+    "eval_documents": 200,
+    "contaminated_eval_items": 2,
+    "contamination_removed_training_documents": 83
+  },
+  "eval_purpose": "Measure script-aware Hindi and Hinglish sentence understanding on held-out source examples.",
+  "rebuild": "Run ./download.sh, install requirements.txt once, then ./run.sh raw <out_dir>; run.sh uses only local files and is offline."
+}
